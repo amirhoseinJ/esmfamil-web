@@ -1,0 +1,17 @@
+{
+  "name": "esmfamil-persian-realtime-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Realtime Persian اسم فامیل web game with local AI and no database.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node scripts/start-both.mjs",
+    "start": "node scripts/start-both.mjs",
+    "server": "node server/index.js",
+    "client": "node client/server.js",
+    "smoke": "node scripts/smoke-test.mjs"
+  }
+}
